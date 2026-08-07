@@ -43,9 +43,9 @@ namespace SICAVI.WinUI
                     ContentFrame.Navigate(typeof(CotizacionView));
                     break;
 
-                case "chatbot":
-                    ContentFrame.Navigate(typeof(ChatBotView));
-                    break;
+                //case "chatbot":
+                //    ContentFrame.Navigate(typeof(ChatBotView));
+                //    break;
             }
         }
     }

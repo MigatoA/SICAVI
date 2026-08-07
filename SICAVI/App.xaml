@@ -12,6 +12,8 @@
                 <!-- Other merged dictionaries here -->
             </ResourceDictionary.MergedDictionaries>
             <conv:DecimalConverter x:Key="DecimalConverter"/>
+            <conv:ZeroToVisibleConverter x:Key="ZeroToVisibleConverter"/>
+            <conv:CurrencyConverter x:Key="CurrencyConverter"/>
             <!-- Other app resources here -->
         </ResourceDictionary>
     </Application.Resources>

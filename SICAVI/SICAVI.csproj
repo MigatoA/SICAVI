@@ -16,7 +16,6 @@
   </PropertyGroup>
   <ItemGroup>
     <None Remove="ViewModels\InventarioView.xaml" />
-    <None Remove="Views\ChatBotView.xaml" />
     <None Remove="Views\CotizacionDialog.xaml" />
     <None Remove="Views\CotizacionView.xaml" />
     <None Remove="Views\DashboardView.xaml" />
@@ -112,11 +111,6 @@
   </ItemGroup>
   <ItemGroup>
     <Page Update="Views\FacturacionView.xaml">
-      <Generator>MSBuild:Compile</Generator>
-    </Page>
-  </ItemGroup>
-  <ItemGroup>
-    <Page Update="Views\ChatBotView.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>
