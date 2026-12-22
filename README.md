@@ -229,11 +229,11 @@ SICAVI se encuentra en **desarrollo activo**. Los módulos principales de invent
 <table>
   <tr>
     <td align="center">
-      <a href="https://github.com/Fra46">
-        <img src="https://github.com/Fra46.png" width="100px;" alt="Andres Zapata"/><br />
+      <a href="https://github.com/MigatoA">
+        <img src="https://github.com/MigatoA.png" width="100px;" alt="Andres Zapata"/><br />
         <sub><b>Andres Zapata</b></sub>
       </a><br />
-      <a href="https://github.com/Fra46">@Fra46</a>
+      <a href="https://github.com/MigatoA">@MigatoA</a>
     </td>
     <td align="center">
       <a href="https://github.com/22MAT11">
