@@ -1,56 +1,141 @@
-# 📦 SICAVI
-![.NET](https://img.shields.io/badge/.NET-8.0-purple)
-![WinUI](https://img.shields.io/badge/WinUI-3-blue)
-![SQLite](https://img.shields.io/badge/Database-SQLite-green)
-![Status](https://img.shields.io/badge/status-en%20desarrollo-yellow)
+<div align="center">
 
-**Sistema de Inventario, Compras y Ventas**  
-Aplicación de escritorio moderna construida con WinUI 3 y arquitectura MVVM.
+  <img src="sicavi-logo.png" alt="SICAVI Logo" width="220" />
 
-![Sicavi Logo](sicavi-logo.png)
+  # SICAVI
 
-Guía de configuración y desarrollo — v1.0
+  ### Sistema de Inventario, Compras y Ventas Inteligente
 
----
+  **Aplicación de escritorio para la gestión integral de una ferretería, construida con WinUI 3 y .NET 8.**
 
-## 📌 1. Descripción
+  [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+  [![WinUI 3](https://img.shields.io/badge/WinUI-3-0078D4?logo=windows&logoColor=white)](https://learn.microsoft.com/windows/apps/winui/winui3/)
+  [![C#](https://img.shields.io/badge/C%23-12-239120?logo=csharp&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
+  [![SQLite](https://img.shields.io/badge/SQLite-Local-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
+  [![EF Core](https://img.shields.io/badge/EF_Core-8.0-512BD4?logo=dotnet&logoColor=white)](https://learn.microsoft.com/ef/core/)
+  [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE.txt)
+  [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+  [![Status](https://img.shields.io/badge/Estado-En%20desarrollo-F59E0B)](#-estado-del-proyecto)
 
-SICAVI es una aplicación diseñada para gestionar:
-
-- 📦 Inventario  
-- 💰 Ventas  
-- 🧾 Facturación  
-- 📊 (Próximamente) Dashboard y analítica  
-- 🤖 (Futuro) Integración con IA  
-
-### 🛠 Stack tecnológico
-
-| Tecnología | Uso |
-|----------|------|
-| WinUI 3 | Interfaz de usuario |
-| .NET 8 | Backend |
-| SQLite | Base de datos |
-| Entity Framework Core | ORM |
-| CommunityToolkit.Mvvm | MVVM |
-| DataGrid Toolkit | UI avanzada |
+</div>
 
 ---
 
-## ⚙️ Requisitos
+## 📌 Descripción
 
-- Visual Studio 2022 (17.8+)
-- .NET 8 SDK
-- Windows App SDK
-- Git
+**SICAVI** (*Sistema de Inventario, Compras y Ventas Inteligente*) es una solución de escritorio moderna orientada a la **gestión integral de ferreterías y comercios de venta al por menor**. Centraliza en una sola aplicación los procesos clave del negocio: control de inventario, ventas, cotizaciones, facturación y seguimiento operativo.
 
-### Workloads necesarios
+El proyecto combina una interfaz nativa de Windows con una arquitectura limpia basada en **MVVM**, persistencia local con **SQLite** y capacidades de generación de documentos PDF y códigos QR, ofreciendo una experiencia rápida, confiable y lista para entornos de escritorio.
 
-Instalar en Visual Studio:
+---
 
-- Desarrollo de escritorio con .NET  
+## 🎓 Participación académica
+
+<div align="center">
+
+| Evento | Detalle |
+|---|---|
+| **Congreso** | VI Congreso Internacional de Convergencia Tecnológica 2026 |
+| **Institución** | Fundación Universitaria del Área Andina |
+| **Sede** | Valledupar, Cesar, Colombia |
+| **Ponencia** | *Sistema de Gestión de una Ferretería con Chatbot e IA* |
+
+<br/>
+
+<img src="Poster%20SICAVI.png" alt="Poster SICAVI - VI Congreso Internacional de Convergencia Tecnológica 2026" width="720" />
+
+<sub>Poster de presentación del proyecto en el VI Congreso Internacional de Convergencia Tecnológica 2026.</sub>
+
+</div>
+
+> SICAVI fue presentado en el **VI Congreso Internacional de Convergencia Tecnológica 2026** de la **Fundación Universitaria del Área Andina (Valledupar)**, como una propuesta de solución tecnológica para la digitalización y optimización de procesos comerciales en ferreterías, integrando gestión operativa, automatización e inteligencia artificial aplicada mediante chatbot.
+
+---
+
+## ✨ Funcionalidades
+
+- **📦 Inventario** — Registro, edición y control de productos con gestión de stock.
+- **💰 Ventas** — Registro de ventas con detalle de productos y seguimiento transaccional.
+- **🧾 Facturación** — Generación y consulta de facturas asociadas a ventas.
+- **📝 Cotizaciones** — Creación y gestión de cotizaciones para clientes.
+- **📊 Dashboard** — Vista general con indicadores clave del negocio.
+- **📄 Documentos PDF** — Generación de documentos comerciales con QuestPDF.
+- **🔳 Códigos QR** — Generación de códigos QR para identificación y trazabilidad.
+- **👥 Gestión de personas** — Manejo de clientes, empleados y roles.
+- **⚙️ Configuración** — Parámetros del sistema y configuración SMTP.
+- **🗄️ Base de datos local** — Persistencia automática con SQLite y migraciones EF Core.
+
+---
+
+## 🛠️ Stack tecnológico
+
+<div align="center">
+
+| Tecnología | Rol | Badge |
+|---|---|---|
+| **C# / .NET 8** | Lenguaje y plataforma base | ![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **WinUI 3** | Interfaz de usuario nativa de Windows | ![WinUI](https://img.shields.io/badge/WinUI_3-0078D4?style=flat-square&logo=windows&logoColor=white) |
+| **Windows App SDK** | Framework de aplicaciones Windows | ![Windows App SDK](https://img.shields.io/badge/Windows_App_SDK-1.8-0078D6?style=flat-square&logo=windows&logoColor=white) |
+| **SQLite** | Base de datos local embebida | ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
+| **Entity Framework Core 8** | ORM y migraciones | ![EF Core](https://img.shields.io/badge/EF_Core-8.0-512BD4?style=flat-square&logo=dotnet&logoColor=white) |
+| **CommunityToolkit.Mvvm** | Patrón MVVM (ObservableProperty, RelayCommand) | ![MVVM](https://img.shields.io/badge/MVVM_Toolkit-8.4-6C2BD9?style=flat-square) |
+| **CommunityToolkit.WinUI DataGrid** | Tablas y grillas avanzadas | ![DataGrid](https://img.shields.io/badge/DataGrid-Toolkit-0078D4?style=flat-square) |
+| **QuestPDF** | Generación de documentos PDF | ![QuestPDF](https://img.shields.io/badge/QuestPDF-2026-2E7D32?style=flat-square) |
+| **QRCoder** | Generación de códigos QR | ![QRCoder](https://img.shields.io/badge/QRCoder-1.8-000000?style=flat-square) |
+
+</div>
+
+---
+
+## 🧱 Arquitectura
+
+El proyecto sigue una arquitectura por capas con patrón **MVVM** (Model-View-ViewModel), separando la interfaz, la lógica de presentación y el acceso a datos.
+
+```text
+SICAVI/
+├── SICAVI/                     # Aplicación WinUI 3 (capa de presentación)
+│   ├── Views/                  # Vistas XAML (UI)
+│   ├── ViewModels/             # Lógica de presentación (MVVM)
+│   ├── Converters/             # Convertidores de binding
+│   ├── Assets/                 # Recursos gráficos
+│   └── SICAVI.csproj
+├── SICAVI.DAL/                 # Capa de acceso a datos
+│   ├── Models/                 # Entidades del dominio
+│   ├── Data/                   # DbContext y configuración EF Core
+│   ├── Services/               # Servicios de datos
+│   ├── Migrations/             # Migraciones de base de datos
+│   └── SICAVI.DAL.csproj
+├── SICAVI.slnx                 # Solución
+├── sicavi-logo.png
+└── README.md
+```
+
+### Módulos principales
+
+| Módulo | Descripción |
+|---|---|
+| `Inventario` | Gestión de productos y stock |
+| `Ventas` | Registro y consulta de ventas |
+| `Cotizaciones` | Creación y seguimiento de cotizaciones |
+| `Facturación` | Emisión y gestión de facturas |
+| `Dashboard` | Indicadores y resumen operativo |
+| `Configuración` | Parámetros del sistema y SMTP |
+
+---
+
+## ✅ Requisitos
+
+- **Windows 10** (17763+) o **Windows 11**
+- [Visual Studio 2022](https://visualstudio.microsoft.com/) (17.8+)
+- [.NET 8 SDK](https://dotnet.microsoft.com/download/dotnet/8.0)
+- **Windows App SDK / WinUI 3**
+
+### Workloads de Visual Studio
+
+- Desarrollo de escritorio con `.NET`
 - Desarrollo de aplicaciones de Windows (WinUI)
 
-### ✔ Verificación
+### Verificación
 
 ```bash
 dotnet --version
@@ -58,227 +143,119 @@ dotnet --version
 
 ---
 
-## 🚀 Instalación
+## 🚀 Instalación y ejecución
 
-### 1. Clonar repositorio
+### 1. Clonar el repositorio
 
 ```bash
 git clone https://github.com/Fra46/SICAVI.git
 cd SICAVI
 ```
 
-### 2. Abrir proyecto
-- Abrir SICAVI.sln en Visual Studio
-- Esperar restauración de paquetes
+### 2. Abrir la solución
 
-### 3. Ejecutar
+- Abrir `SICAVI.slnx` en Visual Studio 2022.
+- Esperar la restauración automática de paquetes NuGet.
 
-```bash
-F5
-```
+### 3. Ejecutar la aplicación
+
+- Seleccionar la plataforma destino (`x64` recomendado).
+- Presionar `F5` para compilar y ejecutar.
 
 ---
 
-## 🗄 Base de datos
-- Tipo: SQLite
-- Creación automática al ejecutar
+## 🗄️ Base de datos
 
-### 📍 Ruta:
+SICAVI utiliza **SQLite** como base de datos local. La base se crea automáticamente al ejecutar la aplicación.
 
-```bash
+**Ruta por defecto:**
+
+```text
 C:\Users\TU_USUARIO\AppData\Local\SICAVI\sicavi.db
 ```
 
-### 🔄 Migraciones
+### Migraciones (Entity Framework Core)
 
-Crear migración:
+Crear una migración:
 
 ```bash
 cd SICAVI.DAL
-dotnet ef migrations add NombreDescriptivo --startup-project ../SICAVI
+dotnet ef migrations add NombreMigracion --startup-project ../SICAVI
 ```
 
-Eliminar última migración:
+Aplicar migraciones:
+
+```bash
+dotnet ef database update --startup-project ../SICAVI
+```
+
+Eliminar la última migración:
 
 ```bash
 dotnet ef migrations remove --startup-project ../SICAVI
 ```
 
-Actualizar BD:
+---
 
-```bash
-dotnet ef database update NombreMigracion --startup-project ../SICAVI
-```
+## 🧭 Estado del proyecto
+
+SICAVI se encuentra en **desarrollo activo**. Los módulos principales de inventario, ventas, cotizaciones, facturación y dashboard ya están integrados en la solución.
+
+### Próximas mejoras
+
+- [ ] Autenticación y control de acceso por roles (Admin / Empleado)
+- [ ] Módulo de reportes avanzados (Excel / PDF)
+- [ ] Configuración de tienda, IVA e impresora
+- [ ] Envío de correos mediante SMTP
+- [ ] Integración de asistente inteligente / chatbot con IA
+- [ ] Empaquetado y distribución instalable
 
 ---
 
-## 🧱 Estructura del proyecto
+## 🤝 Convenciones de desarrollo
 
-```bash
-SICAVI/
- ├── Views/           # UI (XAML)
- ├── ViewModels/      # Lógica MVVM
- ├── Converters/      # Binding helpers
- ├── SICAVI.DAL/      # Acceso a datos
- │   ├── Models/
- │   ├── Data/
- │   ├── Services/
- │   └── Migrations/
- ```
-
----
-
-## 📏 Convenciones de código
-
-### Modelos
-
-```bash
-[ObservableProperty]
-private string nombre;
-```
-
-### Commands
-
-```bash
-[RelayCommand]
-private void EliminarProducto() { }
-```
-
-### Servicios
-
-```bash
-DalExecutor.Execute(() => _context.Productos.ToList());
-```
-
-### Manejo de errores
-
-```bash
-catch (Exception ex)
-{
-    MensajeError = ex.Message;
-    HayError = true;
-}
-```
-
-### Convenciones
-
-| Elemento | Formato         |
-| -------- | --------------- |
-| Clases   | PascalCase      |
-| Métodos  | PascalCase      |
-| Campos   | _camelCase      |
-| XAML     | NombreView.xaml |
-
-
----
-
-### ▶️ Ejecución y Debug
-- ▶ Ejecutar: F5
-- 🐞 Breakpoints: F9
-- 📊 Logs: Ventana Output (EF Core)
-
-### 🐞 Depuración
-- Breakpoints (F9)
-- Output → logs SQL
-- Event Viewer si falla
-
----
-
-## ⚠️ Errores comunes
-
-| Error                  | Solución             |
-| ---------------------- | -------------------- |
-| XamlParseException     | Revisar recursos     |
-| SqliteException        | Reintentar ejecución |
-| DbUpdateException      | Validar datos        |
-| NullReferenceException | Revisar Include()    |
-
----
-
-## 📊 Fases pendientes
-
-### 📈 Fase 4 — Dashboard
-- Ventas del día/mes
-- Stock crítico
-- Últimas ventas
-- Gráfica semanal
-
-### 📁 Archivos:
-
-```bash
-Views/DashboardView.xaml  
-ViewModels/DashboardViewModel.cs
-```
-
-### 📤 Reportes
-
-Instalar:
-
-### Excel
-
-```bash
-dotnet add package ClosedXML
-```
-
-### PDF
-
-```bash
-dotnet add package QuestPDF
-```
-
----
-
-## 🔐 Fase 5 — Configuración y Login
-
-### Configuración
-- Nombre tienda
-- IVA
-- SMTP
-- Impresora
-
-### Login
-- Validación desde SQLite
-- Roles: Admin / Empleado
-
-### Seguridad
-
-```bash
-dotnet add package BCrypt.Net-Next
-```
-
-Uso:
-
-```bash
-BCrypt.HashPassword(password);
-BCrypt.Verify(password, hash);
-```
-
----
-
-## 🌿 Git Workflow
-
-### Crear rama
-
-```bash
-git checkout -b feature/nueva-feature
-```
-
-### Commit
-
-```bash
-git commit -m "feat: nueva funcionalidad"
-```
+| Elemento | Convención |
+|---|---|
+| Clases | `PascalCase` |
+| Métodos | `PascalCase` |
+| Campos privados | `_camelCase` |
+| Vistas XAML | `NombreView.xaml` |
+| Commits | `feat:`, `fix:`, `docs:`, `refactor:` |
 
 ---
 
 ## 👨‍💻 Autores
 
-Andres Zapata
-- GitHub: [@Fra46](https://github.com/Fra46)
-
-Maira Torres
-- GitHub: [@22MAT11](https://github.com/22MAT11)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Fra46">
+        <img src="https://github.com/Fra46.png" width="100px;" alt="Andres Zapata"/><br />
+        <sub><b>Andres Zapata</b></sub>
+      </a><br />
+      <a href="https://github.com/Fra46">@Fra46</a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/22MAT11">
+        <img src="https://github.com/22MAT11.png" width="100px;" alt="Maira Torres"/><br />
+        <sub><b>Maira Torres</b></sub>
+      </a><br />
+      <a href="https://github.com/22MAT11">@22MAT11</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-SICAVI — Documentación interna v1.0 — 2025
+## 📄 Licencia
+
+Este proyecto se distribuye bajo la licencia **MIT**. Consulta el archivo [LICENSE.txt](LICENSE.txt) para más información.
+
+---
+
+<div align="center">
+
+  **SICAVI** — Sistema de Inventario, Compras y Ventas Inteligente  
+  Hecho con 💙 para la gestión inteligente de ferreterías.
+
+</div>
