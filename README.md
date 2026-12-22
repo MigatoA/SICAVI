@@ -148,7 +148,7 @@ dotnet --version
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/Fra46/SICAVI.git
+git clone https://github.com/MigatoA/SICAVI.git
 cd SICAVI
 ```
 
